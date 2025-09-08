@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: #D2D2D2;
+            background-image:
+            repeating-linear-gradient(
+                to right, transparent 0 100px,
+                #25283b22 100px 101px
+            ),
+            repeating-linear-gradient(
+                to bottom, transparent 0 100px,
+                #25283b22 100px 101px
+            );
+        }
+        
+        body::before{
+            position: absolute;
+            width: min(1400px, 90vw);
+            top: 10%;
+            left: 50%;
+            height: 90%;
+            transform: translateX(-50%);
+            content: '';
+            background-image: url(images/bg.png);
+            background-size: 100%;
+            background-repeat: no-repeat;
+            background-position: top center;
+            pointer-events: none;
+        }
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="nav">
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Services</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="banner">
+        <div class="slider" style="--quantity: 10">
+            <div class="item" style="--position: 1"><a href=""></a><img src="images/img1.jpg" alt=""></div>
+            <div class="item" style="--position: 2"><a href=""></a><img src="images/img2.jpg" alt=""></div>
+            <div class="item" style="--position: 3"><a href=""></a><img src="images/img3.jpg" alt=""></div>
+            <div class="item" style="--position: 4"><a href=""></a><img src="images/img4.jpg" alt=""></div>
+            <div class="item" style="--position: 5"><a href=""></a><img src="images/img5.jpg" alt=""></div>
+            <div class="item" style="--position: 6"><a href=""></a><img src="images/img6.jpg" alt=""></div>
+            <div class="item" style="--position: 7"><a href=""></a><img src="images/img7.jpg" alt=""></div>
+            <div class="item" style="--position: 8"><a href=""></a><img src="images/img8.jpg" alt=""></div>
+            <div class="item" style="--position: 9"><a href=""></a><img src="images/img9.jpg" alt=""></div>
+            <div class="item" style="--position: 10"><a href=""></a><img src="images/img10.jpg" alt=""></div>
+        </div>
+        <div class="content">
+            <h1 data-content="CSS ONLY">
+                CSS ONLY
+            </h1>
+            <div class="author">
+                <h2>Muhammad Asad</h2>
+                <p><b>Web Design</b></p>
+                <p>
+                    Rating my web designe
+                </p>
+            </div>
+            <div class="model"></div>
+        </div>
+    </div>
+    
+</body>
+</html>
